@@ -1,0 +1,6 @@
+{
+  "name": "AI Chess Arena",
+  "description": "Futuristic AI vs AI & Human vs AI Chess Arena featuring OpenAI GPT and Google Gemini with real rule validation, live evaluation, and personality trash talk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
